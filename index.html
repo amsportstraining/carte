@@ -27,6 +27,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,sy
 .rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--gold)}
 .who{display:flex;gap:14px;align-items:center;margin-top:24px;padding:14px 16px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
 .av{flex:none;width:50px;height:50px;border-radius:50%;border:2px solid var(--gold);color:var(--gold2);display:grid;place-items:center;font:800 17px Montserrat,sans-serif}
+.who2{margin-top:10px}
 .who b{display:block;font:800 17px/1.2 Montserrat,sans-serif}
 .who span{color:var(--mute);font-size:14px}
 .links{display:grid;gap:10px}
@@ -71,6 +72,10 @@ footer{text-align:center;color:var(--mute);font-size:13px;margin-top:28px}
   </header>
 
   <div class="who">
+    <div class="av">AM</div>
+    <div><b>Antoine Marique</b><span>Fondateur Active Movement Academy · Formateur Personal Trainer EREPS niveau 4</span></div>
+  </div>
+  <div class="who who2">
     <div class="av">JF</div>
     <div><b>Jyoti Feytongs</b><span>Co-formatrice · Personal trainer EREPS niveau 4</span></div>
   </div>
@@ -116,7 +121,7 @@ footer{text-align:center;color:var(--mute);font-size:13px;margin-top:28px}
 </div>
 <script>
 {
-  const txt="Active Movement Academy\nJyoti Feytongs, co-formatrice\nWhatsApp / tél. : +32 483 51 18 06\nE-mail : sportstrainingam@gmail.com\nInstagram : @activemovementacademy";
+  const txt="Active Movement Academy\nAntoine Marique, fondateur et formateur\nJyoti Feytongs, co-formatrice\nWhatsApp / tél. : +32 483 51 18 06\nE-mail : sportstrainingam@gmail.com\nInstagram : @activemovementacademy";
   const b=document.getElementById('copy');
   b.addEventListener('click',async()=>{
     try{await navigator.clipboard.writeText(txt);b.textContent='Coordonnées copiées ✓'}
